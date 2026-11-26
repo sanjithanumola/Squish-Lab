@@ -1,0 +1,6 @@
+{
+  "name": "Squish Lab",
+  "description": "Interactive 3D soft-body physics playground for deforming, bouncing, stretching, and colliding virtual jelly objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
